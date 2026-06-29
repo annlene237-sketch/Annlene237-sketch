@@ -1,16 +1,17 @@
-## Hi there 👋
+# 👋 Hi, I'm Annlene
 
-<!--
-**annlene237-sketch/Annlene237-sketch** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Virtual Assistant | Tech-Savvy & Organized
 
-Here are some ideas to get you started:
+### 🛠️ Tools I Master
+- **Productivity:** Google Workspace, Slack, Notion, Asana
+- **Automation:** Zapier, Make
+- **AI Tools:** ChatGPT, Canva
+- **Admin:** Calendar management, email filtering, data entry
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📂 My VA Projects
+*(Coming soon!)*
+
+### 📫 Let's Connect
+[Upwork:https://www.upwork.com/freelancers/~01a34650823c2c25b3 ] 
+
+[Email : annlene237@gmail.com]
